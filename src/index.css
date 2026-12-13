@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "./styles/cinematic.css";
+@import "./styles/posters.css";
+@import "./styles/music.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tailwind color/font names that point at the CSS variables set in cinematic.css */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-card: var(--card);
+  --color-sea: var(--sea);
+  --color-coral: var(--coral);
+  --color-sun: var(--sun);
+  --color-muted: var(--muted);
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+}
